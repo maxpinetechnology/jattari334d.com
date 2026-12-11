@@ -7,7 +7,7 @@ export const navItems: NavItem[] = [
   { label: 'Home', to: '/' },
   { label: 'Jattari 334d', to: '/jattari-334d' },
   { label: 'Explore', to: '/explore' },
-  { label: 'Markets & Malls', to: '/markets-malls' },
+  { label: 'Retails', to: '/markets-malls' },
   { label: "What's happening next", to: '/projects' },
   { label: 'FAQ', to: '/contact' },
 ];
