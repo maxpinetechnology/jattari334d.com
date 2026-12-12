@@ -1,12 +1,5 @@
 import { Link } from 'react-router-dom';
-import {
-  Facebook,
-  Twitter,
-  Instagram,
-  Youtube,
-  MapPin,
-  Mail,
-} from 'lucide-react';
+import { MapPin, Mail } from 'lucide-react';
 import { navItems, siteConfig } from '@/data/site';
 
 export function Footer() {
@@ -27,25 +20,6 @@ export function Footer() {
             A living town in the doab plains of Uttar Pradesh — where centuries-old heritage,
             bustling markets and a community-driven revival meet. Discover the heart of Jattari 334d.
           </p>
-          <div className="mt-5 flex gap-3">
-            {[
-              { icon: Facebook, href: siteConfig.social.facebook, label: 'Facebook' },
-              { icon: Twitter, href: siteConfig.social.twitter, label: 'Twitter' },
-              { icon: Instagram, href: siteConfig.social.instagram, label: 'Instagram' },
-              { icon: Youtube, href: siteConfig.social.youtube, label: 'YouTube' },
-            ].map(({ icon: Icon, href, label }) => (
-              <a
-                key={label}
-                href={href}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={label}
-                className="rounded-lg border border-gold/30 p-2 text-gold/80 transition hover:bg-gold hover:text-royal-deep hover:shadow-gold-glow"
-              >
-                <Icon className="h-4 w-4" />
-              </a>
-            ))}
-          </div>
         </div>
 
         <div>
