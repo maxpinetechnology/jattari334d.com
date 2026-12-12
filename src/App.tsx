@@ -12,6 +12,7 @@ import Projects from '@/pages/Projects';
 import ProjectDetail from '@/pages/ProjectDetail';
 import Contact from '@/pages/Contact';
 import Sitemap from '@/pages/Sitemap';
+import ButtonControl from '@/pages/ButtonControl';
 import NotFound from '@/pages/NotFound';
 
 export default function App() {
@@ -30,6 +31,7 @@ export default function App() {
           <Route path="/projects/:slug" element={<ProjectDetail />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/sitemap" element={<Sitemap />} />
+          <Route path="/button" element={<ButtonControl />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </Layout>
